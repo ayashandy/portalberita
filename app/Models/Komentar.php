@@ -18,4 +18,14 @@ class Komentar extends Model
         'id_pengguna',
         'isi_komentar',
     ];
+
+    public function pengguna()
+    {
+        return $this->belongsTo(Pengguna::class, 'id_pengguna', 'id_pengguna');
+    }
+
+    public function berita()
+    {
+        return $this->belongsTo(Berita::class, 'id_berita', 'id_berita');
+    }
 }

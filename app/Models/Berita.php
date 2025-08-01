@@ -22,4 +22,14 @@ class Berita extends Model
         'jumlah_dilihat_berita',
         'id_pengguna',
     ];
+
+    public function komentar()
+    {
+        return $this->hasMany(Komentar::class, 'id_berita', 'id_berita');
+    }
+
+    public function pengguna()
+    {
+        return $this->belongsTo(Pengguna::class, 'id_pengguna', 'id_pengguna');
+    }
 }

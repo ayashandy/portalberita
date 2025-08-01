@@ -2,7 +2,7 @@
 
 namespace Database\Seeders;
 
-use App\Models\User;
+use App\Models\Pengguna;
 // use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 
@@ -15,9 +15,17 @@ class DatabaseSeeder extends Seeder
     {
         // User::factory(10)->create();
 
-        User::factory()->create([
-            'name' => 'Test User',
-            'email' => 'test@example.com',
+        // Pengguna::create([
+        //     'nama_pengguna' => 'Ayasha Admin',
+        //     'email_pengguna' => 'admin@example.com',
+        //     'password_pengguna' => bcrypt('password123'),
+        //     'role_pengguna' => 'admin',
+        //     'created_at' => now(),
+        //     'updated_at' => now(),
+        // ]);
+
+        $this->call([
+            BeritaSeeder::class,
         ]);
     }
 }
